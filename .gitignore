@@ -1,0 +1,23 @@
+# Dependencies and build output
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+*.local
+*.log
+npm-debug.log*
+
+# Runtime data and uploaded customer documents
+backend/data/*
+backend/uploads/*
+
+# Editor and operating-system files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
